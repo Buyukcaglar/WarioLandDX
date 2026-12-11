@@ -2,7 +2,12 @@
 
 Wario Land DX brings Game Boy Color graphics to *Wario Land: Super Mario Land 3*. All 40 courses and seven regions have been colorized, from the opening chase on the water to the six endings. The tide at Rice Beach and the lake in Parsley Woods change with the story. Wario, his enemies and the bosses keep the shapes and animations of the original Game Boy artwork.
 
-[Download the v1.0 patch and readme](https://github.com/Buyukcaglar/WarioLandDX/releases/download/v1.0/WarioLandDX-v1.0.zip)
+[Download the v1.1 patch and readme](https://github.com/Buyukcaglar/WarioLandDX/releases/download/v1.1/WarioLandDX-v1.1.zip)
+
+### Changes in v1.1
+
+- Hidden item boxes blend into their surroundings until Wario bumps them. The scenery stays visible behind the bouncing box for nine frames, then the used block appears. Five concealed boxes in the crystal caves of Courses 16, 19 and 26 also received corrected shading.
+- During the Course 32 lake-drain sequence, the receding water now reveals the dry lakebed on Kitchen Island.
 
 ![Title screen with DX on the lower-right corner of the sign](screenshots/01-title.png) ![Rice Beach](screenshots/02-rice-beach.png) ![Mt. Teapot](screenshots/03-mt-teapot.png)
 
@@ -17,7 +22,7 @@ Wario Land DX brings Game Boy Color graphics to *Wario Land: Super Mario Land 3*
 | File | SHA-256 |
 | --- | --- |
 | Original Game Boy cartridge dump | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| v1.0 IPS patch | `1ddd5ccbc7239f6142f777b90d12077a34adb0cff33b85a46227645cb6dd65cf` |
-| Patched 2 MiB Game Boy Color image | `3a5045c1ada5621b6f399ba02c1ae2e260287d632a7e593678d7863d0b1948e0` |
+| v1.1 IPS patch | `8390f77ddd9db2cec9eaf0924f69f1c76c0fe64675e5174992744ca84682d69c` |
+| Patched 2 MiB Game Boy Color image | `8264ba27cd996eb2d346431d6ecf8a548a99c878adfa75403d7d6536655f92d8` |
 
 The project used [Kak2X’s Wario Land disassembly](https://github.com/Kak2X/wl/tree/2e2f3095c07d36bef85951e6ed981275bf4fcb88) to identify and verify the original game routines.
