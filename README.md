@@ -6,6 +6,7 @@ Wario Land DX brings Game Boy Color graphics to *Wario Land: Super Mario Land 3*
 
 ## Changes in v1.3
 
+- Restored the blinking cursor in the status bar editor. Pause during a course and press Select 16 times. Hold B and press Left or Right to move, or Up or Down to change a digit.
 - Wario's nose now stays pink in all five forms, including when he turns, climbs or swims. His cheeks and the highlights on his nose keep their original colors.
 - Wario also has a pink nose in the opening chase, on both the portrait and moving figure at file select, and on the island and regional maps.
 - Removed stray purple pixels under Wario's chin during the opening jump, the boat landing and the three front-facing poses.
@@ -31,8 +32,8 @@ Captured from v1.3 at 160 × 144 pixels.
 | File | SHA-256 |
 | --- | --- |
 | Original Game Boy cartridge dump | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| v1.3 IPS patch | `ecc273a88089f4094c80d2bcce1ce46712e23afd795f69b22909f4e7de2e9920` |
-| Patched 2 MiB Game Boy Color image | `6df8116142e1eb91def0a1bb2df1b265752d7bceeb8eba536f45871b8f2d27f0` |
+| v1.3 IPS patch | `23412a756923a7a1999b94aa55c7a0e226a15af63c421b685bbdfec47fff7706` |
+| Patched 2 MiB Game Boy Color image | `324c950b9ae5054b6ab0d5bad5fdcb8bb920d04d7ade494e40235bc7eb234f0e` |
 
 The project used [Kak2X’s Wario Land disassembly](https://github.com/Kak2X/wl/tree/2e2f3095c07d36bef85951e6ed981275bf4fcb88) to identify and verify the original game routines.
 
