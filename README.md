@@ -2,7 +2,12 @@
 
 Wario Land DX brings Game Boy Color graphics to *Wario Land: Super Mario Land 3*. All 40 courses and seven regions have been colorized, from the opening chase on the water to the six endings. The tide at Rice Beach and the lake in Parsley Woods change with the story. The color work follows the original Game Boy sprite outlines and animation timing.
 
-[Download the v1.3 patch and readme](https://github.com/Buyukcaglar/WarioLandDX/releases/download/v1.3/WarioLandDX-v1.3.zip)
+[Download the v1.4 patch and readme](https://github.com/Buyukcaglar/WarioLandDX/releases/download/v1.4/WarioLandDX-v1.4.zip)
+
+## Changes in v1.4
+
+- Wario's nose now matches its gameplay pink throughout the treasure room, with all four hats and in both directions.
+- Removed stray purple shading from his arms and gloves when he crouches to throw treasure, counts coins, shrugs, folds his arms or blinks.
 
 ## Changes in v1.3
 
@@ -32,8 +37,8 @@ Captured from v1.3 at 160 × 144 pixels.
 | File | SHA-256 |
 | --- | --- |
 | Original Game Boy cartridge dump | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| v1.3 IPS patch | `23412a756923a7a1999b94aa55c7a0e226a15af63c421b685bbdfec47fff7706` |
-| Patched 2 MiB Game Boy Color image | `324c950b9ae5054b6ab0d5bad5fdcb8bb920d04d7ade494e40235bc7eb234f0e` |
+| v1.4 IPS patch | `2cf0bf68d448d43a8a79f2d490e0f087be832cbca2069e4a7e6939995783eee2` |
+| Patched 2 MiB Game Boy Color image | `93c20b6ac962b73f28e48a8c2dbf05aa19041c24544ede826a9835cc66fe3138` |
 
 The project used [Kak2X’s Wario Land disassembly](https://github.com/Kak2X/wl/tree/2e2f3095c07d36bef85951e6ed981275bf4fcb88) to identify and verify the original game routines.
 
