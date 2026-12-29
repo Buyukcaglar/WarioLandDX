@@ -2,7 +2,14 @@
 
 Wario Land DX brings Game Boy Color graphics to *Wario Land: Super Mario Land 3*. All 40 courses and seven regions have been colorized, from the opening chase on the water to the six endings. The tide at Rice Beach and the lake in Parsley Woods change with the story. The color work follows the original Game Boy sprite outlines and animation timing.
 
-[Download the v1.4 patch and readme](https://github.com/Buyukcaglar/WarioLandDX/releases/download/v1.4/WarioLandDX-v1.4.zip)
+[Download the v1.5 patch and readme](https://github.com/Buyukcaglar/WarioLandDX/releases/download/v1.5/WarioLandDX-v1.5.zip)
+
+## Changes in v1.5
+
+- Hearts and Garlic, Bull, Jet and Dragon Pots now show their own colors as they pop out of item boxes. Course 1 keeps its original colors.
+- Wario's yellow shirt and skin tones now show on the Kitchen Island map and all seven area maps.
+- Corrected the colors of Wario's arms and gloves on File Select, when he stands or crouches, and in rooms with treasure chests.
+- Fixed glove colors in the Stove Canyon and Genie boss rooms. The Genie's outline keeps its v1.4 timing in Course 40.
 
 ## Changes in v1.4
 
@@ -37,8 +44,8 @@ Captured from v1.3 at 160 × 144 pixels.
 | File | SHA-256 |
 | --- | --- |
 | Original Game Boy cartridge dump | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| v1.4 IPS patch | `2cf0bf68d448d43a8a79f2d490e0f087be832cbca2069e4a7e6939995783eee2` |
-| Patched 2 MiB Game Boy Color image | `93c20b6ac962b73f28e48a8c2dbf05aa19041c24544ede826a9835cc66fe3138` |
+| v1.5 IPS patch | `87848b0394ad51fab7413df169e84e294cee515c0c2f0412c310b5dfa2fb6949` |
+| Patched 2 MiB Game Boy Color image | `2f0d2dbc700597b56270bf8b6e672dbc979f27ad252c91f9a4d48fd07ce48cd6` |
 
 The project used [Kak2X’s Wario Land disassembly](https://github.com/Kak2X/wl/tree/2e2f3095c07d36bef85951e6ed981275bf4fcb88) to identify and verify the original game routines.
 
